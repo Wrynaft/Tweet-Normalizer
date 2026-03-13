@@ -1,0 +1,20 @@
+# Ignore large dataset and original raw files
+*.txt
+*.csv
+
+# Ignore large model directories
+fine_tuned_t5_preprocess_to_en_5k_sample/
+fine_tuned_t5_preprocess_to_ms_2k_sample/
+
+# Ignore Jupyter and Gradio caches
+.ipynb_checkpoints/
+.gradio/
+
+# Ignore duplicate/experimental notebooks
+DatasetPrep.ipynb
+MsianTweetNormalizer.ipynb
+malaysianNormalization.ipynb
+fineTune_bertweet.ipynb
+
+# Junk files
+0.26.0'
